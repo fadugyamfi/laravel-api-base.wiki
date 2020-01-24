@@ -125,6 +125,6 @@ the `routes/api.php` file.
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
-// adds all the basic endpoints for GET, POST, PUT, DELETE 
+// adds all the basic endpoints for GET, POST, PUT, DELETE as well as `/search` and `/count` endpoints
 Route::apiResource('todos', 'TodoController'); 
 ```
