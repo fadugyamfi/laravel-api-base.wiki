@@ -1,6 +1,6 @@
 Most laravel applications have a `User` model that is used both for configuring Authentication and handling general user data management. To configure your `User` model to take advantage of the base `ApiModel` functionality, you must implement the `CommonModel` interface and use the `CommonFunctions` trait to get the full functionality directly.
 
-```
+```php
 <?php
 
 namespace App\Models;
