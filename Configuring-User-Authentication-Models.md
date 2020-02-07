@@ -10,7 +10,7 @@ use Illuminate\Foundation\Auth\User as Authenticatable;
 use LaravelApiBase\Models\CommonFunctions;
 use LaravelApiBase\Models\CommonModel;
 
-class User extends Authenticatable implements CommonModel, JWTSubject
+class User extends Authenticatable implements CommonModel
 {
 
     use Notifiable, CommonFunctions;
